@@ -4,7 +4,7 @@ La idea es jugar con no a la IA. Une hechicere destruye todas las raíces a su p
 
 Reto: Encontrar la raíz del problema antes de que se acabe el tiempo.
 
-El texto del reto es el texto inicial.
+Texto inicial: Encuentra la raíz del problema antes de que se agote el tiempo.
 
 Texto final: Lo siento, no hemos podido ponerle IA a los enemigos.
 
